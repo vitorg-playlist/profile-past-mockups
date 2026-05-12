@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Option B — Hybrid</title>
+<link rel="stylesheet" href="_shared.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">classpass</div>
+    <nav>
+      <span>Gifts</span><span>Videos</span><span>Upcoming</span><span>551 credits</span>
+    </nav>
+  </header>
+
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="avatar">V</div>
+      <div class="username">Vitor Gomes</div>
+      <div class="credits-info">551 credits remaining. <a href="#">Get more</a></div>
+      <div class="cycle">Next cycle begins 5/14</div>
+      <ul class="tabs">
+        <li>Upcoming (0)</li>
+        <li class="active">Past (7)</li>
+        <li>Favorites (2)</li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <div class="legend">
+        <strong>Option B — Hybrid.</strong>
+        Compact summary row by default; expanding reveals the full stacked review + labeled business reply.
+        Toggle uses the project's <code>FaqItem</code> pattern (button + aria-expanded + arrow rotates
+        on <code>$speed--fast</code>).
+      </div>
+
+      <h1>Past Classes</h1>
+
+      <article class="booking">
+        <div class="booking-image">Yoga</div>
+        <div class="booking-body">
+          <h2 class="booking-title">The Candlelight Restorative Yoga</h2>
+          <p class="booking-venue">Willow Yoga Studio — Greenwich Village · Katharine</p>
+          <div class="booking-meta">
+            Fri, Jul 19 · 5:30 PM EDT<br />
+            118 Delancey Street, New York, NY, 10002
+          </div>
+          <div class="booking-credits">6 credits</div>
+
+          <button class="toggle-row" type="button"
+                  aria-expanded="false" aria-controls="review-1">
+            <span class="stars">★ ★ ★ <span class="off">★ ★</span></span>
+            <span class="toggle-label">You reviewed this</span>
+            <span class="reply-pill">1 reply</span>
+            <span class="arrow" aria-hidden="true"></span>
+          </button>
+          <div id="review-1" class="review-block" hidden>
+            <div class="review-header">
+              <span class="label">Your review</span>
+              <span class="review-date">Jul 19, 2026</span>
+              <a class="edit-link" href="#">Edit</a>
+            </div>
+            <p class="review-text">
+              While the studio itself is pretty and the class was alright, the floors in the practice room
+              were filthy, covered with a bunch of dirt and hair. Not what I expected for the price.
+            </p>
+            <div class="reply-bubble">
+              <div class="reply-label">Response from the business</div>
+              Hi there, thank you for sharing this. We're sorry your experience felt distracting rather
+              than grounding. That's not what we want for any guest — we've spoken to the cleaning team
+              about turnover.
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="booking">
+        <div class="booking-image">Frost<br />Recovery</div>
+        <div class="booking-body">
+          <h2 class="booking-title">Citrus Greens Bowl</h2>
+          <p class="booking-venue">Coastline Kitchen — Flatiron</p>
+          <div class="booking-meta">
+            Wed, Jul 3 · 1:45 PM EDT<br />
+            118 Delancey Street, New York, NY, 10002
+          </div>
+          <div class="booking-credits">6 credits</div>
+
+          <button class="toggle-row" type="button"
+                  aria-expanded="true" aria-controls="review-2">
+            <span class="stars">★ ★ ★ ★ ★</span>
+            <span class="toggle-label">You reviewed this</span>
+            <span class="arrow" aria-hidden="true"></span>
+          </button>
+          <div id="review-2" class="review-block">
+            <div class="review-header">
+              <span class="label">Your review</span>
+              <span class="review-date">Jul 3, 2026</span>
+              <a class="edit-link" href="#">Edit</a>
+            </div>
+            <p class="review-text">
+              Absolutely loved this bowl — perfectly portioned and so fresh. Will be back next week.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="booking">
+        <div class="booking-image">Frost<br />Recovery</div>
+        <div class="booking-body">
+          <h2 class="booking-title">Core Flow with Cassie</h2>
+          <p class="booking-venue">Northstar Yoga · Cassie</p>
+          <div class="booking-meta">
+            Mon, Jun 24 · 2:30 PM EDT<br />
+            118 Delancey Street, New York, NY, 10002
+          </div>
+          <div class="booking-credits">9 credits</div>
+
+          <div class="cta-row">
+            <span class="muted">How was your class?</span>
+            <a class="review-action" href="#" style="margin-left:auto;">Add review</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="booking">
+        <div class="booking-image">Frost<br />Recovery</div>
+        <div class="booking-body">
+          <h2 class="booking-title">class 2</h2>
+          <p class="booking-venue">Frost Recovery</p>
+          <div class="booking-meta">
+            Fri, 5/1 · 7:00 AM EDT<br />
+            <span class="tz-note">This business is in a different timezone.</span><br />
+            118 Delancey Street, New York, NY, 10002
+          </div>
+          <div class="booking-credits">7 credits</div>
+        </div>
+        <span class="status-badge">Late cancellation</span>
+      </article>
+    </main>
+  </div>
+  <script src="_toggle.js"></script>
+</body>
+</html>

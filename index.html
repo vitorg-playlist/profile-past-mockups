@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Profile Past — design options gallery</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #fafafa;
+    color: #1d1d1f;
+  }
+  header {
+    padding: 20px 32px;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  header h1 { margin: 0 0 6px; font-size: 18px; }
+  header p { margin: 0; font-size: 13px; color: #666; }
+
+  .option {
+    padding: 32px;
+    border-bottom: 1px solid #ececec;
+  }
+  .option-header {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  .option-header h2 { margin: 0; font-size: 20px; }
+  .option-header .tag {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #777;
+  }
+  .option-header .open-link {
+    margin-left: auto;
+    font-size: 13px;
+    color: #2c5cff;
+    text-decoration: none;
+  }
+  .option-desc {
+    margin: 0 0 16px;
+    font-size: 13px;
+    color: #555;
+    max-width: 800px;
+  }
+
+  .viewport-row {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 24px;
+    align-items: start;
+  }
+
+  .frame-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #888;
+    margin-bottom: 8px;
+  }
+
+  .frame-desktop {
+    width: 100%;
+    height: 720px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .frame-desktop iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .phone {
+    width: 390px;
+    height: 720px;
+    border: 12px solid #1d1d1f;
+    border-radius: 36px;
+    background: #fff;
+    overflow: hidden;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.15);
+  }
+  .phone iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  @media (max-width: 1100px) {
+    .viewport-row {
+      grid-template-columns: 1fr;
+    }
+    .phone { margin: 0 auto; }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Profile · Past Classes — design options</h1>
+    <p>Each row shows the desktop view (left) and a phone-width view (right) of the same HTML. Resize your window or click into each file to interact.</p>
+  </header>
+
+  <section class="option">
+    <div class="option-header">
+      <h2>Option A · Stacked</h2>
+      <span class="tag">review-centric (Yelp / Google / TripAdvisor)</span>
+      <a class="open-link" href="option-a-stacked.html" target="_blank">Open standalone ↗</a>
+    </div>
+    <p class="option-desc">
+      Full review always visible. Business reply sits indented directly below, labeled. Best when this
+      page doubles as the user's review archive.
+    </p>
+    <div class="viewport-row">
+      <div>
+        <div class="frame-label">Desktop</div>
+        <div class="frame-desktop"><iframe src="option-a-stacked.html"></iframe></div>
+      </div>
+      <div>
+        <div class="frame-label">Mobile (390px)</div>
+        <div class="phone"><iframe src="option-a-stacked.html"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="option">
+    <div class="option-header">
+      <h2>Option B · Hybrid</h2>
+      <span class="tag">collapsed row + stacked expand</span>
+      <a class="open-link" href="option-b-hybrid.html" target="_blank">Open standalone ↗</a>
+    </div>
+    <p class="option-desc">
+      Compact summary row by default (transactional convention, like Airbnb/OpenTable). Clicking expands
+      into the Yelp/Google stacked layout: full review + labeled "Response from the business" reply.
+    </p>
+    <div class="viewport-row">
+      <div>
+        <div class="frame-label">Desktop</div>
+        <div class="frame-desktop"><iframe src="option-b-hybrid.html"></iframe></div>
+      </div>
+      <div>
+        <div class="frame-label">Mobile (390px)</div>
+        <div class="phone"><iframe src="option-b-hybrid.html"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="option">
+    <div class="option-header">
+      <h2>Option C · Stacked + threaded review</h2>
+      <span class="tag">venue/neighborhood + indented thread + reserved action column</span>
+      <a class="open-link" href="option-c-po.html" target="_blank">Open standalone ↗</a>
+    </div>
+    <p class="option-desc">
+      Built on the stacked direction: street/zip removed (venue · neighborhood only), date + time on one
+      line, user review wrapped in an indented left-accent "thread", gray reply bubble preserved, and the
+      right column holds a primary action (<em>Rebook</em>) the way Upcoming does.
+    </p>
+    <div class="viewport-row">
+      <div>
+        <div class="frame-label">Desktop</div>
+        <div class="frame-desktop"><iframe src="option-c-po.html"></iframe></div>
+      </div>
+      <div>
+        <div class="frame-label">Mobile (390px)</div>
+        <div class="phone"><iframe src="option-c-po.html"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="option">
+    <div class="option-header">
+      <h2>Option D · Collapsible + threaded review</h2>
+      <span class="tag">option C's data + option B's toggle</span>
+      <a class="open-link" href="option-d-collapsed.html" target="_blank">Open standalone ↗</a>
+    </div>
+    <p class="option-desc">
+      Same data and refinements as Option C (venue · neighborhood, single-line date + time, reserved
+      action column) but the review starts collapsed behind a summary row and expands into the indented
+      thread on click.
+    </p>
+    <div class="viewport-row">
+      <div>
+        <div class="frame-label">Desktop</div>
+        <div class="frame-desktop"><iframe src="option-d-collapsed.html"></iframe></div>
+      </div>
+      <div>
+        <div class="frame-label">Mobile (390px)</div>
+        <div class="phone"><iframe src="option-d-collapsed.html"></iframe></div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
